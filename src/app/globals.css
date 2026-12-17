@@ -38,3 +38,22 @@ body {
 .btn-primary { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
 .btn-dark { background: var(--color-ink); border-color: var(--color-ink); color: #fff; }
 .card { border: 1px solid var(--color-line); border-radius: 10px; padding: 16px; }
+
+/* Inline-editable table cell: looks like text until hovered or focused. */
+.cell {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  padding: 6px 8px;
+  font-size: 13px;
+  background: transparent;
+  min-height: 34px;
+}
+.cell:hover { border-color: var(--color-line); }
+.cell:focus { border-color: var(--color-accent); background: #fff; outline: none; }
+select.cell { padding-right: 2px; }
+.grid-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.grid-table th { text-align: left; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--color-muted); padding: 6px 8px; white-space: nowrap; }
+.grid-table td { border-top: 1px solid var(--color-line); padding: 1px 2px; vertical-align: middle; }
+.pill { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 600; }
